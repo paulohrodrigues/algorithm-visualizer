@@ -1,0 +1,38 @@
+.array-stage {
+  height:90px;
+  display:flex;
+  align-items:flex-end;
+  gap:6px;
+  margin-bottom:10px;
+}
+.cell-wrap {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:4px;
+}
+.cell {
+  width:50px;
+  height:50px;
+  border:2px solid #3a3a3a;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:1.1rem;
+  font-weight:bold;
+  color:var(--text);
+  transition:border-color .3s,color .3s,transform .35s,box-shadow .3s,opacity .3s;
+}
+.cidx { font-size:.6rem; color:#444; user-select:none; }
+
+.cell.key    { border-color:var(--key);   color:var(--key);   transform:translateY(-18px); box-shadow:0 8px 22px rgba(227,179,65,.3); }
+.cell.cmp    { border-color:var(--cmp);   color:var(--cmp);   box-shadow:0 0 12px rgba(88,166,255,.3); }
+.cell.swap   { border-color:var(--swap);  color:var(--swap);  box-shadow:0 0 12px rgba(255,123,114,.3); }
+.cell.sorted { border-color:var(--sorted);color:var(--sorted);}
+.cell.pivot  { border-color:var(--pivot); color:var(--pivot); box-shadow:0 0 12px rgba(188,140,255,.3); }
+.cell.min    { border-color:var(--min);   color:var(--min);   box-shadow:0 0 12px rgba(57,208,216,.3); }
+.cell.found  { border-color:var(--found); color:var(--found); transform:translateY(-18px); box-shadow:0 8px 24px rgba(57,211,84,.4); }
+.cell.out    { opacity:.18; }
+.cell.dim    { opacity:.28; border-color:#2a2a2a; }
+.cell.done   { border-color:var(--sorted);color:var(--sorted);box-shadow:0 0 8px rgba(63,185,80,.15); }

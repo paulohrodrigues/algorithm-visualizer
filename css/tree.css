@@ -1,0 +1,36 @@
+:root { --rb-black: #8b949e; }
+
+.tree-stage {
+  min-height: 220px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 10px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.tree-svg { display: block; overflow: visible; }
+
+.tree-empty { color: #555; font-size: .8rem; padding: 90px 0; }
+
+.tree-edge { stroke: var(--border); stroke-width: 2; }
+
+.tree-node circle {
+  stroke-width: 2.5;
+  transition: stroke .3s, fill .3s, stroke-width .3s;
+}
+.tree-node text {
+  fill: #fff;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  font-weight: bold;
+  user-select: none;
+}
+
+.tree-node.red circle   { fill: rgba(255,123,114,.18); stroke: var(--swap); }
+.tree-node.black circle { fill: var(--bg3);            stroke: var(--rb-black); }
+
+.tree-node.cmp circle { stroke: var(--cmp);   stroke-width: 3.5; }
+.tree-node.new circle { stroke: var(--key);   stroke-width: 3.5; }
+.tree-node.fix circle { stroke: var(--pivot); stroke-width: 3.5; }
