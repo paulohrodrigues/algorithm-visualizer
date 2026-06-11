@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Algorithm Visualizer</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/array.css">
+<link rel="stylesheet" href="css/tree.css">
+<link rel="stylesheet" href="css/linear.css">
+</head>
+<body>
+
+<h1>ALGORITHM VISUALIZER</h1>
+<p class="subtitle">Step through classic sorting, searching, tree and data-structure algorithms</p>
+
+<nav class="cat-tabs" id="cat-tabs"></nav>
+
+<div class="algo-bar" id="algo-bar"></div>
+
+<div class="info-bar">
+  <span class="algo-name" id="algo-name"></span>
+  <span class="badge">TIME · <b id="time-badge"></b></span>
+  <span class="badge">SPACE · <b id="space-badge"></b></span>
+</div>
+
+<p class="desc" id="desc"></p>
+
+<div class="array-stage" id="array"></div>
+
+<div class="legend" id="legend"></div>
+<div class="status" id="status" aria-live="polite"></div>
+<div class="code-block" id="code"></div>
+
+<div class="controls">
+  <button class="ctrl" id="btnBack">← Back</button>
+  <button class="ctrl" id="btnReset">↺ Reset</button>
+  <button class="ctrl" id="btnStep">Step →</button>
+  <button class="ctrl" id="btnPlay">▶ Play</button>
+  <div class="speed-wrap">Speed <input type="range" id="speed" min="1" max="10" value="4"></div>
+  <button class="ctrl" id="btnRandom" style="display:none">↻ Shuffle</button>
+  <div class="search-ctrl" id="param-ctrl" style="display:none">
+    <span id="param-label">Target:</span> <input type="number" id="param-input" value="28" min="1" max="100">
+    <button class="ctrl" id="btnParam">Run</button>
+  </div>
+</div>
+<div class="progress" id="progress"></div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
