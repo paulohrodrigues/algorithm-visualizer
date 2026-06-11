@@ -1,0 +1,17 @@
+{
+  "name": "test-sort",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Algorithm visualizer",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
